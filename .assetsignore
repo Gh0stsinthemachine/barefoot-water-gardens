@@ -1,0 +1,11 @@
+# Files Cloudflare should not publish as part of the site
+.git
+.gitignore
+.assetsignore
+.vercel
+.wrangler
+.claude
+.DS_Store
+node_modules
+vercel.json
+wrangler.jsonc
